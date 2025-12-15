@@ -25,6 +25,14 @@ define chapter = Character(None,
     window_background=None,
     what_outlines=[(2, "#000000", 0, 0)] 
 )
+
+define chapter = Character(None, 
+    kind=centered, 
+    what_font="fonts/SarasaUiSC-Regular.ttf", 
+    what_size=80, 
+    what_color="#ffffff"
+)
+
 # 定义一个名为 full 的变换
 transform full:
     # fit "cover"  # 强制铺满屏幕，多余裁切
@@ -50,7 +58,7 @@ transform screeen:
 
 define flash = Fade(0.1, 0.0, 0.5, color="#fff")
 
-
+image white = Solid("#ffffff")
 
 # 旁白 (不需要定义名字，直接使用)
 
@@ -130,7 +138,7 @@ label start:
     label chapter_1:
 
         scene black with fade
-        centered "{size=80}{color=#ffffff}第一章{/color}{/size}"
+        chapter "第一章"
 
 
         # 场景1信息: 苏军烈士陵园入口 / 早秋 / 晴朗但风大
@@ -290,7 +298,7 @@ label start:
     label chapter_2:
         
         scene black with fade
-        centered "{size=80}{color=#ffffff}第二章{/color}{/size}"
+        chapter "第二章"
 
 
         # 场景1信息: 旅顺日俄监狱旧址博物馆外墙 / 下午 / 阴云密布
@@ -455,7 +463,7 @@ label start:
     label chapter_3:
         
         scene black with fade
-        centered "{size=80}{color=#ffffff}第三章{/color}{/size}"
+        chapter "第三章"
         
         # 场景信息: 万忠墓纪念馆外长阶 / 傍晚 / 无风
         scene bg wanzhong steps at full with fade
@@ -641,7 +649,7 @@ label start:
     label chapter_4:
         
         scene black with fade
-        centered "{size=80}{color=#ffffff}第四章{/color}{/size}"
+        chapter "第四章"
 
         # 场景信息: 东鸡冠山北堡垒遗址 / 傍晚 / 风力增强
         # scene bg_mountain_fort
@@ -790,7 +798,7 @@ label start:
     label finale:
         
         scene black with fade
-        centered "{size=80}{color=#ffffff}终章{/color}{/size}"
+        chapter "终章"
 
         # 场景信息: 东鸡冠山下山步道 / 夜晚 / 城市夜景
         scene bg dalian nightview at full with fade
@@ -839,7 +847,7 @@ label start:
         "屏幕中央，没有红色的警告框，只有一行淡淡的字，在背景里缓缓浮现，如同镌刻在时光的底片上。"
 
         scene black with fade
-        centered "{size=50}{color=#ffffff}历史不会说话，但它一直渴望被听见。\n谢谢你们，成为了它的听众。{/color}{/size}"
+        chapter "历史不会说话，但它一直渴望被听见。\n谢谢你们，成为了它的听众。"
 
         scene bg dalian nightview2 at full with fade
 

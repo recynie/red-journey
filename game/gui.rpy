@@ -6,6 +6,7 @@
 ## 行。
 init offset = -2
 
+
 ## 调用 gui.init 会将样式重置为合理的默认值，并设置游戏的宽度和高度（基准分辨
 ## 率）。
 init python:
